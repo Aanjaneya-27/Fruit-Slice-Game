@@ -17,7 +17,7 @@ Responsive Design: The game is designed to be playable on various screen sizes.
 - Built With:
 This project leverages a powerful combination of front-end technologies to bring the game to life.
 
-HTML5: The backbone of the game's structure.
+HTML5:- The backbone of the game's structure.
 
 CSS3:- For a clean, modern, and engaging visual design.
 
