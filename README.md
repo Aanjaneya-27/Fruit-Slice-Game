@@ -23,4 +23,4 @@ CSS3:- For a clean, modern, and engaging visual design.
 
 JavaScript:- The core logic, handling everything from fruit generation to mouse event
 
-jQuery:- A fast, small, and feature-rich JavaScript library used for simplified DOM manipulati
+jQuery:- A fast, small, and feature-rich JavaScript library used for simplified DOM manipulat
