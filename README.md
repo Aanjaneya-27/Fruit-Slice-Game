@@ -19,7 +19,7 @@ This project leverages a powerful combination of front-end technologies to bring
 
 HTML5:- The backbone of the game's structure.
 
-CSS3:- For a clean, modern, and engaging visual design.
+CSS3:- For a clean, modern, and engaging visual design
 
 JavaScript:- The core logic, handling everything from fruit generation to mouse event
 
