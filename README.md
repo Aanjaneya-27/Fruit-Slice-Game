@@ -21,6 +21,6 @@ HTML5:- The backbone of the game's structure.
 
 CSS3:- For a clean, modern, and engaging visual design.
 
-JavaScript:- The core logic, handling everything from fruit generation to mouse events
+JavaScript:- The core logic, handling everything from fruit generation to mouse event
 
 jQuery:- A fast, small, and feature-rich JavaScript library used for simplified DOM manipulati
